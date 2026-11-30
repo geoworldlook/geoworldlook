@@ -17,8 +17,8 @@ Each module is a standalone repository with its own pipeline, validation and doc
 |---|---|---|---|---|
 | [**AgriScreen**](https://github.com/geoworldlook/agriscreen) | Is this vineyard entering drought? | Sentinel-2 (10 m), ERA5-Land, satellite soil water index | soil sensors at 11 sites (ICOS, ISMN), Météo-France | v1.4.0 · active, runs weekly |
 | [**EGMS Check**](https://github.com/geoworldlook/egms-check) | Can EGMS InSAR be trusted to monitor subsidence? | EGMS L2b / L3, Sentinel-1 | GNSS (NGL), state levelling (NRW) | v1.0.0 · active |
-| [**Air Check**](https://github.com/geoworldlook/air-check) | Is the air-quality forecast right in my city? | CAMS PM2.5 forecast (Copernicus Atmosphere) | official stations in 27 cities (EEA) | v1.1.0 · active, runs daily |
-| [**Water Check**](https://github.com/geoworldlook/water-check) | Does radar see the water level change in a reservoir? | Sentinel-1 radar (RTC, from a STAC catalogue) | water-level gauges at 9 lakes and reservoirs (4 national networks) | v1.1.0 · active, runs daily |
+| [**Air Check**](https://github.com/geoworldlook/air-check) | Is the air-quality forecast right in my city? | CAMS PM2.5 forecast (Copernicus Atmosphere) | official stations in 27 cities (EEA) | v1.2.0 · active, runs daily |
+| [**Water Check**](https://github.com/geoworldlook/water-check) | Does radar see the water level change in a reservoir? | Sentinel-1 radar (RTC, from a STAC catalogue) | water-level gauges at 9 lakes and reservoirs (4 national networks) | v1.1.2 · active, runs daily |
 | [**geoworldlook-web**](https://github.com/geoworldlook/geoworldlook-web) | Where the results are published | Next.js, MapLibre | — | live |
 
 <details>
@@ -80,10 +80,10 @@ Each module is a standalone repository with its own pipeline, validation and doc
 |---|---|
 | EO data | Sentinel-1/2, ERA5-Land, EGMS, Landsat 8, airborne LiDAR |
 | Processing | Python (pandas, NumPy, SciPy, rasterio, GeoPandas), Google Earth Engine, QGIS / PyQGIS, ArcGIS, PostGIS |
-| Machine learning | scikit-learn, TensorFlow, PyTorch (SEN2SR super-resolution) |
+| Machine learning | scikit-learn (Random Forest, SVM), object-based image analysis, TensorFlow (MSc thesis) |
 | Validation | in-situ match-ups, bootstrap confidence intervals, Brier score, pre-registered criteria |
 | Engineering | reproducible Colab pipelines, daily GitHub Actions runs, Docker, STAC, offline self-tests, manifests with checksums |
-| Learning now | xarray, U-Net segmentation |
+| Learning now | xarray, deep learning (U-Net segmentation) |
 
 ---
 
@@ -101,4 +101,4 @@ Each module is a standalone repository with its own pipeline, validation and doc
 
 ### Contact
 
-📫 geo.world.look@gmail.com · 🌍 [geoworldlook.vercel.app](https://geoworldlook.vercel.app)
+📫 geo.world.look@gmail.com · 🌍 [geoworldlook.vercel.app](https://geoworldlook.vercel.app) · 💼 [LinkedIn](https://www.linkedin.com/in/dawid-sajewski-12830b21b/)
