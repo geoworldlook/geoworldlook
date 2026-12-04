@@ -51,8 +51,8 @@ Each module is a standalone repository with its own pipeline, validation and doc
 - Corrected forecast (a small regression per station, MOS; rules fixed before the hold-out year was computed):
   beats the rule "tomorrow will be like today" in 27 of 27 cities and the raw forecast in 27 of 27
   (median error 3.95 µg/m³ against 5.48 raw and 5.16 for the rule).
-- Raw forecast, last 365 days: clearly better than the rule in 9 cities, clearly worse in 7 (winter over-forecast
-  in Milano, Katowice, Warszawa and Torino).
+- Raw forecast alone, same hold-out year: lower error than the rule in 13 of 27 cities; it fails mostly in winter
+  (large over-forecast in Milano, Katowice, Warszawa and Torino). The rolling 365-day verdicts are in the live panel.
 - Live tests with rules fixed in advance: raw forecast 2026-11-16 to 2027-02-13, corrected forecast 2026-11-18 to 2027-02-15.
 - [Live panel](https://geoworldlook.github.io/air-check/showcase/aircheck_panel.html), updated automatically every day.
 
