@@ -80,19 +80,19 @@ Each module is a standalone repository with its own pipeline, validation and doc
 |---|---|
 | EO data | Sentinel-1/2, ERA5-Land, EGMS, Landsat 8, airborne LiDAR |
 | Processing | Python (pandas, NumPy, SciPy, rasterio, GeoPandas), Google Earth Engine, QGIS / PyQGIS, ArcGIS, PostGIS |
-| Machine learning | scikit-learn (Random Forest, SVM), object-based image analysis, TensorFlow (MSc thesis) |
+| Machine learning | scikit-learn (Random Forest, SVM), object-based image analysis, TensorFlow (master's thesis) |
 | Validation | in-situ match-ups, bootstrap confidence intervals, Brier score, pre-registered criteria |
 | Engineering | reproducible Colab pipelines, daily GitHub Actions runs, Docker, STAC, offline self-tests, manifests with checksums |
 | Learning now | xarray, deep learning (U-Net segmentation) |
 
 ---
 
-### Earlier work (2024, archived)
+### Earlier work (published in 2024, archived)
 
 | Project | Data | What it shows |
 |---|---|---|
 | [landsat-lst-ndvi](https://github.com/geoworldlook/landsat-lst-ndvi) | Landsat 8 thermal and optical | land surface temperature with NDVI-based emissivity (ArcPy) |
-| [lidar-powerline-classification](https://github.com/geoworldlook/lidar-powerline-classification) | airborne LiDAR (LAS) | power-line conductor detection with a neural network (TensorFlow), MSc thesis |
+| [lidar-powerline-classification](https://github.com/geoworldlook/lidar-powerline-classification) | airborne LiDAR (LAS) | power-line conductor detection with a neural network (TensorFlow), master's thesis, 2021–2022 |
 | [renewable-energy-site-selection](https://github.com/geoworldlook/renewable-energy-site-selection) | BDOT10k, solar and wind rasters | PV and wind site screening for all 16 Polish provinces (PyQGIS, PostGIS) |
 | [f1-race-pace-prediction](https://github.com/geoworldlook/f1-race-pace-prediction) | FastF1 timing data | per-driver LSTM forecasts, checked race by race |
 | [pulsar-classification](https://github.com/geoworldlook/pulsar-classification) | radio-astronomy candidates | imbalanced classification done honestly (PCA + KNN) |
